@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS Layout Practice Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Fixed badge in the bottom-right corner -->
+  <div class="fixed-badge">Fixed</div>
+
+  <div class="wrapper">
+
+    <!-- Page Header -->
+    <header class="card">
+      <h1>CSS Layout Practice Page</h1>
+      <p>Practice CSS Grid, Flexbox, Positioning, Media Queries, and More!</p>
+    </header>
+
+    <!-- ── CSS Grid ── -->
+    <section class="card">
+      <h2 class="section-heading">🔲 CSS Grid Practice</h2>
+
+      <h3 class="sub-heading">Basic Grid (Auto-fit &amp; Minmax)</h3>
+      <div class="auto-grid">
+        <div class="tile">Grid Item 1</div>
+        <div class="tile">Grid Item 2</div>
+        <div class="tile">Grid Item 3</div>
+        <div class="tile">Grid Item 4</div>
+        <div class="tile">Grid Item 5</div>
+        <div class="tile">Grid Item 6</div>
+      </div>
+
+      <h3 class="sub-heading">Advanced Grid Layout</h3>
+      <div class="adv-grid">
+        <div class="tile span-header">Header (spans 3 columns)</div>
+        <div class="tile span-sidebar">Sidebar</div>
+        <div class="tile span-main">Main Content</div>
+        <div class="tile span-ads">Ads</div>
+        <div class="tile span-fl">Footer Left</div>
+        <div class="tile span-fr">Footer Right</div>
+      </div>
+    </section>
+
+    <!-- ── Flexbox ── -->
+    <section class="card">
+      <h2 class="section-heading">📦 Flexbox Practice</h2>
+
+      <h3 class="sub-heading">Flexible Items</h3>
+      <div class="flex-row">
+        <div class="tile">Flex Item 1</div>
+        <div class="tile">Flex Item 2</div>
+        <div class="tile">Flex Item 3</div>
+      </div>
+
+      <h3 class="sub-heading">Flex Direction &amp; Alignment</h3>
+      <div class="flex-spaced">
+        <div class="tile">Left</div>
+        <div class="tile">Center</div>
+        <div class="tile">Right</div>
+      </div>
+
+      <div class="flex-col">
+        <div class="tile">Column Item 1</div>
+        <div class="tile">Column Item 2</div>
+        <div class="tile">Column Item 3</div>
+      </div>
+    </section>
+
+    <!-- ── Positioning ── -->
+    <section class="card">
+      <h2 class="section-heading">📍 Position Practice</h2>
+
+      <div class="tile sticky-bar">Sticky Header (scroll to see effect)</div>
+
+      <div class="rel-box">
+        <div class="tile">Relative Container</div>
+        <div class="tile abs-item">Absolute Position</div>
+      </div>
+
+      <p class="note">Notice the fixed position element in the bottom-right corner!</p>
+    </section>
+
+    <!-- ── Table ── -->
+    <section class="card">
+      <h2 class="section-heading">📊 Table Practice</h2>
+
+      <h3 class="sub-heading">Styled Data Table</h3>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Position</th>
+              <th>Department</th>
+              <th>Salary</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>John Doe</td>
+              <td>Frontend Developer</td>
+              <td>Engineering</td>
+              <td>$75,000</td>
+              <td>Active</td>
+            </tr>
+            <tr>
+              <td>Jane Smith</td>
+              <td>UX Designer</td>
+              <td>Design</td>
+              <td>$68,000</td>
+              <td>Active</td>
+            </tr>
+            <tr>
+              <td>Mike Johnson</td>
+              <td>Backend Developer</td>
+              <td>Engineering</td>
+              <td>$80,000</td>
+              <td>On Leave</td>
+            </tr>
+            <tr>
+              <td>Sarah Wilson</td>
+              <td>Product Manager</td>
+              <td>Product</td>
+              <td>$90,000</td>
+              <td>Active</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-heading">Responsive Card Layout (Alternative to Tables)</h3>
+      <div class="person-cards">
+        <div class="person-card">
+          <h4>John Doe</h4>
+          <p><strong>Position:</strong> Frontend Developer</p>
+          <p><strong>Department:</strong> Engineering</p>
+          <p><strong>Salary:</strong> $75,000</p>
+        </div>
+        <div class="person-card">
+          <h4>Jane Smith</h4>
+          <p><strong>Position:</strong> UX Designer</p>
+          <p><strong>Department:</strong> Design</p>
+          <p><strong>Salary:</strong> $68,000</p>
+        </div>
+        <div class="person-card">
+          <h4>Mike Johnson</h4>
+          <p><strong>Position:</strong> Backend Developer</p>
+          <p><strong>Department:</strong> Engineering</p>
+          <p><strong>Salary:</strong> $80,000</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Forms ── -->
+    <section class="card">
+      <h2 class="section-heading">📝 Form &amp; Input Practice</h2>
+
+      <div class="form-wrap">
+        <div class="form-cols">
+
+          <!-- Left column -->
+          <div>
+            <h3 class="sub-heading">Text Inputs</h3>
+
+            <div class="field">
+              <label for="full-name">Full Name</label>
+              <input type="text" id="full-name" placeholder="Enter your full name" />
+            </div>
+            <div class="field">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" class="input-success" placeholder="your@email.com" value="john@example.com" />
+            </div>
+            <div class="field">
+              <label for="password">Password</label>
+              <input type="password" id="password" class="input-error" placeholder="Enter password" />
+            </div>
+            <div class="field">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="+1 (555) 123-4567" />
+            </div>
+          </div>
+
+          <!-- Right column -->
+          <div>
+            <h3 class="sub-heading">Select &amp; Options</h3>
+
+            <div class="field">
+              <label for="country">Country</label>
+              <select id="country">
+                <option value="">Select a country</option>
+                <option value="us">United States</option>
+                <option value="ca">Canada</option>
+                <option value="uk">United Kingdom</option>
+                <option value="de">Germany</option>
+                <option value="fr">France</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Preferred Contact Method</label>
+              <div class="radio-row">
+                <label class="radio-label">
+                  <input type="radio" name="contact" value="email" /> Email
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="contact" value="phone" /> Phone
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="contact" value="sms" /> SMS
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="check-label">
+                <input type="checkbox" /> Subscribe to newsletter
+              </label>
+              <label class="check-label">
+                <input type="checkbox" /> I agree to the terms and conditions
+              </label>
+            </div>
+          </div>
+
+        </div><!-- /.form-cols -->
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Enter your message here..."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="date">Date</label>
+          <input type="date" id="date" />
+        </div>
+
+        <div class="field">
+          <label for="range">Range Slider</label>
+          <input type="range" id="range" min="0" max="100" value="50" />
+        </div>
+
+      </div><!-- /.form-wrap -->
+    </section>
+
+  </div><!-- /.wrapper -->
+</body>
+</html>
