@@ -197,7 +197,6 @@ body {
 }
 
 .flex-spaced .tile {
-  flex: 1;
   margin: 0;
 }
 
@@ -232,8 +231,10 @@ body {
   overflow: hidden;
 }
 
-.rel-box .tile {
-  display: inline-block;
+.rel-box > .tile:first-child {
+  width: 100%;
+  margin: 0;
+  border-radius: var(--radius-md);
 }
 
 .abs-item {
